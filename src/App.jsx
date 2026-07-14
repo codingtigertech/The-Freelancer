@@ -1,12 +1,23 @@
+import Header from "@/components/header/Header";
+import Hero from "@/components/hero/Hero";
+import CTA from "@/components/cta/CTA";
+import Process from "@/components/process/Process";
+import Services from "@/components/services/Services";
+import Footer from "@/components/footer/Footer";
+
 const App = () => {
   return (
-    <div className="bg-slate-950 h-screen flex items-center justify-center p-5 md:p-10">
-      <h1
-        className="text-center font-bold text-5xl bg-clip-text text-transparent bg-linear-to-br from-green-400 via-white to-green-800 
-        animate-pulse"
-      >
-        Website Coming Soon ...
-      </h1>
+    <div className="min-h-screen bg-background text-white overflow-x-hidden">
+      <Header />
+
+      <main className="pt-28">
+        <Hero />
+        <Services/>
+        <Process/>
+        <CTA/>
+      </main>
+
+      <Footer/>
     </div>
   );
 };
