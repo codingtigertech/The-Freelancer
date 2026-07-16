@@ -1,10 +1,26 @@
+import { useRef } from "react";
+import { useGSAP } from "@gsap/react";
 import HeroBackground from "@/components/hero/HeroBackground";
-import HeroContent from "@/components/hero/HeroContent";
-import HeroImage from "@/components/hero/HeroImage";
+import HeroContent from "@/components/hero/heroContent/HeroContent";
+import HeroImage from "@/components/hero/heroImage/HeroImage";
+import { heroEntrance } from "@/components/hero/HeroAnimations";
+import { heroParallax } from "@/components/hero/HeroParallax";
 
 export default function Hero() {
+  const heroRef = useRef(null);
+
+  useGSAP(
+    () => {
+      heroEntrance(heroRef.current);
+      return heroParallax(heroRef.current);
+    },
+    {
+      scope: heroRef,
+    },
+  );
+
   return (
-    <section className="relative isolate overflow-hidden">
+    <section ref={heroRef} className="relative isolate overflow-hidden">
       <HeroBackground />
 
       <div className="relative z-10 mx-auto flex min-h-[calc(100dvh-7rem)] max-w-7xl items-center px-5 py-24">
