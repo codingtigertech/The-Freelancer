@@ -1,4 +1,18 @@
-import { FaStar, FaUsers, FaRegClock } from "react-icons/fa";
+import {
+  FaStar,
+  FaUsers,
+  FaRegClock,
+  FaBroom,
+  FaWarehouse,
+  FaTruckMoving,
+  FaPeopleCarry,
+  FaBullhorn,
+  FaClipboardCheck,
+  FaPhoneAlt,
+  FaUserCheck,
+  FaTools,
+  FaHandshake,
+} from "react-icons/fa";
 import { HiBadgeCheck } from "react-icons/hi";
 import { MdWorkHistory } from "react-icons/md";
 import { BsChatQuoteFill } from "react-icons/bs";
@@ -77,5 +91,86 @@ export const heroImageCards = [
     icon: BsChatQuoteFill,
     iconBg: "bg-primary/15",
     iconColor: "text-primary",
+  },
+];
+
+export const services = [
+  {
+    id: 1,
+    icon: FaBroom,
+    title: "Cleaning Services",
+    description:
+      "Professional cleaning staff for homes, offices, commercial spaces and events.",
+  },
+
+  {
+    id: 2,
+    icon: FaWarehouse,
+    title: "Warehouse Labour",
+    description:
+      "Reliable manpower for loading, unloading, packaging and warehouse operations.",
+  },
+
+  {
+    id: 3,
+    icon: FaTruckMoving,
+    title: "Loading & Shifting",
+    description:
+      "Safe and efficient labour for relocation, transportation and heavy lifting.",
+  },
+
+  {
+    id: 4,
+    icon: FaPeopleCarry,
+    title: "Exhibition Staff",
+    description:
+      "Skilled workers for exhibitions, trade shows, stalls and promotional events.",
+  },
+
+  {
+    id: 5,
+    icon: FaBullhorn,
+    title: "Marketing Team",
+    description:
+      "Experienced promoters and marketing staff to help grow your business.",
+  },
+
+  {
+    id: 6,
+    icon: FaClipboardCheck,
+    title: "Event Support",
+    description:
+      "Complete workforce for corporate events, functions and public gatherings.",
+  },
+];
+
+export const processSteps = [
+  {
+    id: 1,
+    icon: FaPhoneAlt,
+    title: "Contact Us",
+    description:
+      "Call, WhatsApp or Instagram us with your manpower requirement.",
+  },
+
+  {
+    id: 2,
+    icon: FaUserCheck,
+    title: "Requirement Discussion",
+    description: "We understand your work, location, workforce and schedule.",
+  },
+
+  {
+    id: 3,
+    icon: FaTools,
+    title: "Labour Assignment",
+    description: "Verified workers are assigned according to your requirement.",
+  },
+
+  {
+    id: 4,
+    icon: FaHandshake,
+    title: "Work Completed",
+    description: "Our team completes the work professionally and on time.",
   },
 ];
