@@ -12,6 +12,10 @@ import {
   FaUserCheck,
   FaTools,
   FaHandshake,
+  FaClock,
+  FaShieldAlt,
+  FaRupeeSign,
+  FaMapMarkerAlt,
 } from "react-icons/fa";
 import { HiBadgeCheck } from "react-icons/hi";
 import { MdWorkHistory } from "react-icons/md";
@@ -172,5 +176,107 @@ export const processSteps = [
     icon: FaHandshake,
     title: "Work Completed",
     description: "Our team completes the work professionally and on time.",
+  },
+];
+
+export const whyChooseData = [
+  {
+    id: 1,
+    icon: FaUserCheck,
+    title: "Verified Workforce",
+    description: "Background checked and reliable labour.",
+  },
+
+  {
+    id: 2,
+    icon: FaClock,
+    title: "Quick Response",
+    description: "Fast confirmation and workforce deployment.",
+  },
+
+  {
+    id: 3,
+    icon: FaHandshake,
+    title: "Professional Service",
+    description: "Disciplined workers for every assignment.",
+  },
+
+  {
+    id: 4,
+    icon: FaShieldAlt,
+    title: "Trusted & Safe",
+    description: "Dependable manpower for every project.",
+  },
+
+  {
+    id: 5,
+    icon: FaRupeeSign,
+    title: "Affordable Pricing",
+    description: "Transparent pricing with no hidden charges.",
+  },
+
+  {
+    id: 6,
+    icon: FaUsers,
+    title: "Skilled Team",
+    description: "Experienced workforce for multiple industries.",
+  },
+
+  {
+    id: 7,
+    icon: FaPhoneAlt,
+    title: "Easy Booking",
+    description: "Book through call, WhatsApp or Instagram.",
+  },
+
+  {
+    id: 8,
+    icon: FaMapMarkerAlt,
+    title: "Local Availability",
+    description: "Serving Amravati and nearby locations.",
+  },
+];
+
+export const faqData = [
+  {
+    id: 1,
+    question: "What types of labour services do you provide?",
+    answer:
+      "We provide manpower for cleaning, warehouse work, exhibitions, events, loading & unloading, shifting and general labour requirements.",
+  },
+
+  {
+    id: 2,
+    question: "Which locations do you serve?",
+    answer:
+      "We primarily serve Amravati and nearby areas. Contact us for availability in your location.",
+  },
+
+  {
+    id: 3,
+    question: "Can I hire workers for a single day?",
+    answer:
+      "Yes. You can hire labour for a few hours, a single day or long-term projects depending on your requirement.",
+  },
+
+  {
+    id: 4,
+    question: "How quickly can workers reach my location?",
+    answer:
+      "Depending on availability and location, we try to arrange workers as quickly as possible, often on the same day.",
+  },
+
+  {
+    id: 5,
+    question: "How can I book your service?",
+    answer:
+      "Simply call us, send a WhatsApp message or contact us through Instagram with your requirements.",
+  },
+
+  {
+    id: 6,
+    question: "What are your charges?",
+    answer:
+      "Pricing depends on the type of work, number of workers and duration. Contact us for a customized quote.",
   },
 ];

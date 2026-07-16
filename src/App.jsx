@@ -4,6 +4,8 @@ import CTA from "@/components/cta/CTA";
 import Process from "@/components/process/Process";
 import Services from "@/components/services/Services";
 import Footer from "@/components/footer/Footer";
+import WhyChoose from "@/components/whyChoose/WhyChoose";
+import FAQ from "@/components/faq/FAQ";
 
 const App = () => {
   return (
@@ -14,7 +16,9 @@ const App = () => {
         <Hero />
         <Services/>
         <Process/>
+        <WhyChoose/>
         <CTA/>
+        <FAQ/>
       </main>
 
       <Footer/>
