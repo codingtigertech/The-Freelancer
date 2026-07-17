@@ -16,7 +16,7 @@ export default function SmallMenu() {
 
       <div
         className={clsx(
-          "absolute right-0 top-11 p-7 border border-primary/15 bg-card/80 backdrop-blur-3xl rounded-2xl transition-all ease-in-out duration-500",
+          "absolute right-0 top-11 p-7 border border-primary/15 bg-card/95 backdrop-blur-3xl rounded-2xl transition-all ease-in-out duration-500",
           open
             ? "translate-y-0 scale-100 opacity-100 visible pointer-events-auto"
             : "-translate-y-3 scale-95 opacity-0 invisible pointer-events-none",

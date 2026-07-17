@@ -1,11 +1,11 @@
 import Hero from "@/assets/images/hero.webp";
-import { heroImageCards } from "@/data";
 import FloatingCard from "@/components/hero/heroImage/FloatingCard";
 import HeroParticles from "@/components/hero/heroImage/HeroParticles";
+import { heroImageCards } from "@/data";
 
 export default function HeroImage() {
   return (
-    <div className="relative flex justify-center items-center">
+    <div className="relative max-lg:my-24 flex justify-center items-center">
       <div
         data-hero="glow"
         className="absolute w-152 h-152 rounded-full bg-primary/12 blur-[120px]"
@@ -22,7 +22,7 @@ export default function HeroImage() {
         <img
           src={Hero}
           alt="Educated Labour"
-          className="w-full max-w-152 object-contain select-none drop-shadow-[0_40px_80px_rgba(0,0,0,0.45)]"
+          className="w-full max-w-152 max-lg:scale-180 object-contain select-none drop-shadow-[0_40px_80px_rgba(0,0,0,0.45)] mask-[linear-gradient(to_bottom,black_70%,transparent_100%) [-webkit-mask-image:linear-gradient(to_bottom,black_70%,transparent_100%)]"
           draggable={false}
         />
       </div>

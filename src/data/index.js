@@ -27,6 +27,30 @@ export const data = {
     address: "Amravati, Maharashtra",
     instagram_url: "https://www.instagram.com/educated_labour_amravati/",
   },
+  hero: {
+    badge: {
+      primary: "Available for Daily Work",
+      secondary: "Trustworthy & Sincere",
+    },
+    heading: {
+      first: "Your Trusted ",
+      firstGreen: "Freelance ",
+      second: "Helping Hand in ",
+      secondGreen: "Amravati ",
+    },
+    description:
+      "Need someone reliable for household help, office work, events, technical assistance or labour? I am here to help.",
+    buttons: {
+      primary: {
+        href: "#contact",
+        text: "Hire Me",
+      },
+      secondary: {
+        href: "#services",
+        text: "Explore Services",
+      },
+    },
+  },
 };
 
 export const navLinks = [
@@ -75,7 +99,7 @@ export const stats = [
 export const heroImageCards = [
   {
     key: 1,
-    position: "-top-6 left-6",
+    position: "-top-32 lg:-top-20 left-6",
     h3: "4.9 Rating",
     p: "Trusted by Clients",
     icon: FaStar,
@@ -85,7 +109,7 @@ export const heroImageCards = [
 
   {
     key: 2,
-    position: "top-0 -right-10",
+    position: "-top-24 lg:-top-20 -right-6 lg:-right-1",
     h3: "150+ Workers",
     p: "Ready Every Day",
     icon: FaUsers,
@@ -95,7 +119,7 @@ export const heroImageCards = [
 
   {
     key: 3,
-    position: "top-[48%] -right-8",
+    position: "top-0 lg:top-16 -right-6 lg:-right-8",
     h3: "15 Min",
     p: "Average Response",
     icon: FaRegClock,
@@ -105,7 +129,7 @@ export const heroImageCards = [
 
   {
     key: 4,
-    position: "bottom-10 -left-8",
+    position: "bottom-40 -left-6",
     h3: "Verified",
     p: "Background Checked",
     icon: HiBadgeCheck,
@@ -115,7 +139,7 @@ export const heroImageCards = [
 
   {
     key: 5,
-    position: "-bottom-5 right-0",
+    position: "-bottom-24 lg:-bottom-5 -right-6 lg:right-0",
     h3: "8+ Years",
     p: "Industry Experience",
     icon: MdWorkHistory,
@@ -125,7 +149,7 @@ export const heroImageCards = [
 
   {
     key: 6,
-    position: "left-1/2 -translate-x-1/2 -bottom-28",
+    position: "-bottom-16 left-0",
     h3: "500+ Reviews",
     p: "Satisfied Customers",
     icon: BsChatQuoteFill,

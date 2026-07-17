@@ -1,4 +1,5 @@
 import { HiBadgeCheck } from "react-icons/hi";
+import { data } from "@/data";
 
 export default function HeroBadge() {
   return (
@@ -8,11 +9,6 @@ export default function HeroBadge() {
       hover:shadow-[0_0_40px_rgba(94,215,96,0.12)]"
     >
       <div className="flex items-center gap-2">
-        <span className="relative flex h-2.5 w-2.5">
-          <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-primary opacity-40" />
-          <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-primary" />
-        </span>
-
         <div className="flex h-8 w-8 items-center justify-center rounded-full bg-primary/15">
           <HiBadgeCheck className="text-lg text-primary" />
         </div>
@@ -20,10 +16,12 @@ export default function HeroBadge() {
 
       <div className="flex flex-col leading-none">
         <span className="text-sm font-semibold text-white">
-          Trusted & Verified
+          {data.hero.badge.primary}
         </span>
 
-        <span className="mt-1 text-xs text-muted">Professional Workforce</span>
+        <span className="sm:mt-1 text-xs text-muted">
+          {data.hero.badge.secondary}
+        </span>
       </div>
     </div>
   );
