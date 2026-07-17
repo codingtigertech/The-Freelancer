@@ -19,3 +19,7 @@
   --color-muted: #9aa5a0;
   --color-disabled: #6f7a75;
 }
+
+html {
+  scroll-behavior: smooth;
+}

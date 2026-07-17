@@ -21,6 +21,42 @@ import { HiBadgeCheck } from "react-icons/hi";
 import { MdWorkHistory } from "react-icons/md";
 import { BsChatQuoteFill } from "react-icons/bs";
 
+export const data = {
+  header: {
+    title: "Educated Labour",
+    address: "Amravati, Maharashtra",
+    instagram_url: "https://www.instagram.com/educated_labour_amravati/",
+  },
+};
+
+export const navLinks = [
+  {
+    id: 1,
+    title: "Home",
+    href: "#",
+  },
+  {
+    id: 2,
+    title: "Services",
+    href: "#services",
+  },
+  {
+    id: 3,
+    title: "About",
+    href: "#about",
+  },
+  {
+    id: 4,
+    title: "FAQ",
+    href: "#faq",
+  },
+  {
+    id: 5,
+    title: "Contact",
+    href: "#contact",
+  },
+];
+
 export const stats = [
   {
     value: "500+",

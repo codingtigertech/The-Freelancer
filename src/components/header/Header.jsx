@@ -1,11 +1,14 @@
 import { useEffect, useRef, useState } from "react";
 import { gsap } from "gsap";
 import { useGSAP } from "@gsap/react";
+import clsx from "clsx";
 import Logo from "@/assets/images/logo.webp";
 import { FiMapPin } from "react-icons/fi";
+
 import { FaArrowRight, FaInstagram } from "react-icons/fa";
-import NavLink from "@/components/header/NavLink";
-import clsx from "clsx";
+import { data } from "@/data";
+import Navbar from "./Navbar";
+import SmallMenu from "./SmallMenu";
 
 gsap.registerPlugin(useGSAP);
 
@@ -20,11 +23,11 @@ export default function Header() {
         y: -80,
         opacity: 0,
       },
-      { 
-        y: 0, 
-        opacity: 1, 
-        duration: 0.9, 
-        ease: "power3.out" 
+      {
+        y: 0,
+        opacity: 1,
+        duration: 0.9,
+        ease: "power3.out",
       },
     );
   }, []);
@@ -42,10 +45,13 @@ export default function Header() {
   }, []);
 
   return (
-    <header ref={headerRef} className="fixed inset-x-0 top-0 z-50 px-5 pt-5">
+    <header
+      ref={headerRef}
+      className="fixed inset-x-0 top-0 z-50 px-3 sm:px-5 pt-5"
+    >
       <div
         className={clsx(
-          "mx-auto flex items-center justify-between w-full max-w-7xl rounded-3xl px-7 transition-all duration-500",
+          "mx-auto flex items-center justify-between w-full max-w-7xl rounded-3xl px-4 sm:px-7 transition-all duration-500",
           scrolled
             ? "h-16 border border-primary/20 bg-card/80 shadow-[0_12px_40px_rgba(0,0,0,0.45)] backdrop-blur-3xl"
             : "h-18 border border-primary/15 bg-card/65 backdrop-blur-2xl",
@@ -62,32 +68,21 @@ export default function Header() {
 
           <div className="leading-tight">
             <h1 className="text-lg font-semibold tracking-tight">
-              Educated Labour
+              {data.header.title}
             </h1>
 
             <div className="mt-1 flex items-center gap-1.5 text-xs text-muted">
               <FiMapPin size={13} className="text-primary" />
-              <span>Amravati, Maharashtra</span>
+              <span>{data.header.address}</span>
             </div>
           </div>
         </a>
 
-        <nav
-          className="hidden lg:flex items-center gap-2 rounded-full border border-primary/10 
-        bg-surface/50 p-2"
-        >
-          <NavLink href={"#"} active>
-            Home
-          </NavLink>
-          <NavLink href="#services">Services</NavLink>
-          <NavLink href="#about">About</NavLink>
-          <NavLink href="#faq">FAQ</NavLink>
-          <NavLink href="#contact">Contact</NavLink>
-        </nav>
+        <Navbar />
 
-        <div className="flex items-center gap-3">
+        <div className="max-lg:hidden flex items-center gap-3">
           <a
-            href="https://www.instagram.com/educated_labour_amravati/"
+            href={data.header.instagram_url}
             target="_blank"
             aria-label="Visit on Instagram"
             className="flex items-center justify-center w-11 h-11 rounded-2xl border border-primary/15 
@@ -107,6 +102,8 @@ export default function Header() {
             />
           </a>
         </div>
+
+        <SmallMenu />
       </div>
     </header>
   );
