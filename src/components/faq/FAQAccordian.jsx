@@ -1,6 +1,6 @@
 import { useState } from "react";
-import { faqData } from "@/data";
 import FAQItem from "@/components/faq/FAQItem";
+import { faqData } from "@/data";
 
 export default function FAQAccordion() {
   const [openId, setOpenId] = useState(1);

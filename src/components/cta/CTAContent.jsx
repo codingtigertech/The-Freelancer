@@ -1,4 +1,5 @@
 import CTAButtons from "@/components/cta/CTAButtons";
+import { data } from "@/data";
 
 export default function CTAContent() {
   return (
@@ -14,24 +15,21 @@ export default function CTAContent() {
           data-cta="badge"
           className="inline-flex rounded-full border border-primary/15 bg-background/40 px-5 py-2.5 text-sm font-medium text-primary"
         >
-          Ready To Hire?
+          {data.cta.badge}
         </span>
 
         <h2
           data-cta="heading"
           className="mx-auto mt-6 max-w-4xl md:text-6xl text-4xl font-bold leading-tight tracking-tight"
         >
-          Need Reliable Labour
-          <br />
-          For Your Next Project?
+          {data.cta.heading}
         </h2>
 
         <p
           data-cta="description"
           className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-text"
         >
-          Get verified manpower quickly for exhibitions, cleaning, warehouse
-          work, events and much more.
+          {data.cta.description}
         </p>
 
         <CTAButtons />

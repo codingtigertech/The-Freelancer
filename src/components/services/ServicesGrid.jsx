@@ -1,5 +1,5 @@
-import { services } from "@/data";
 import ServiceCard from "@/components/services/ServiceCard";
+import { services } from "@/data";
 
 export default function ServicesGrid() {
   return (

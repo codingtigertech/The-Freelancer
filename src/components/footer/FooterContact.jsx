@@ -1,6 +1,6 @@
 import { FaInstagram, FaPhoneAlt } from "react-icons/fa";
-
 import { FiMapPin } from "react-icons/fi";
+import { data, socials } from "@/data";
 
 export default function FooterContact() {
   return (
@@ -10,15 +10,17 @@ export default function FooterContact() {
       <div className="mt-6 space-y-5">
         <div className="flex gap-3">
           <FiMapPin className="mt-1 text-primary" />
-
-          <span className="text-text">Amravati, Maharashtra</span>
+          <span className="text-text">{data.footer.address}</span>
         </div>
 
         <div className="flex gap-3">
           <FaPhoneAlt className="mt-1 text-primary" />
 
-          <a href="tel:+919876543210" className="text-text hover:text-primary">
-            +91 XXXXX XXXXX
+          <a
+            href={data.cta.buttons.primary.href}
+            className="text-text hover:text-primary"
+          >
+            {socials.whatsapp}
           </a>
         </div>
 
@@ -26,12 +28,12 @@ export default function FooterContact() {
           <FaInstagram className="mt-1 text-primary" />
 
           <a
-            href="https://www.instagram.com/educated_labour_amravati/"
+            href={socials.instagram_url}
             target="_blank"
             rel="noreferrer"
             className="text-text hover:text-primary"
           >
-            @educated_labour_amravati
+            {socials.instagram_handle}
           </a>
         </div>
       </div>

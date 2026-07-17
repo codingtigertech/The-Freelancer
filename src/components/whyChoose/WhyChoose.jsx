@@ -10,6 +10,7 @@ export default function WhyChoose() {
   return (
     <section
       ref={sectionRef}
+      id="about"
       className="relative isolate overflow-hidden py-32"
     >
       <div className="absolute left-1/2 top-1/2 w-136 h-136 -translate-x-1/2 -translate-y-1/2 rounded-full bg-primary/8 blur-[150px]" />

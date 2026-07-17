@@ -1,5 +1,5 @@
+import WhyChooseCard from "@/components/whyChoose/WhyChooseCard";
 import { whyChooseData } from "@/data";
-import WhyChooseCard from "./WhyChooseCard";
 
 export default function WhyChooseGrid() {
   return (

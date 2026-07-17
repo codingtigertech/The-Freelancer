@@ -19,7 +19,7 @@ export default function FloatingCard({ position, icon: Icon, h3, p, index }) {
 
         <div>
           <h3 className="sm:text-lg font-semibold">{h3}</h3>
-          <p className="text-xs text-muted">{p}</p>
+          <p className="text-xs sm:text-sm text-muted">{p}</p>
         </div>
       </div>
     </div>

@@ -10,7 +10,7 @@ export default function HeroContent() {
 
       <h1
         data-hero="heading"
-        className="mt-7 text-5xl md:text-6xl xl:text-7xl font-bold leading-[1.05] tracking-tight text-white"
+        className="mt-7 text-5xl md:text-6xl xl:text-7xl font-bold leading-[1.05] tracking-tight"
       >
         {data.hero.heading.first}
         <span className="text-primary">{data.hero.heading.firstGreen}</span>

@@ -1,4 +1,5 @@
 import Logo from "@/assets/images/logo.webp";
+import { data } from "@/data";
 
 export default function FooterBrand() {
   return (
@@ -13,16 +14,15 @@ export default function FooterBrand() {
         </div>
 
         <div>
-          <h3 className="text-xl font-semibold text-white">Educated Labour</h3>
-
-          <p className="text-sm text-muted">Amravati, Maharashtra</p>
+          <h3 className="text-xl font-semibold text-white">
+            {data.footer.title}
+          </h3>
+          <p className="text-sm text-muted">{data.footer.address}</p>
         </div>
       </div>
 
       <p className="mt-8 max-w-md leading-7 text-text">
-        Providing trusted manpower for exhibitions, cleaning, warehouse
-        operations, loading, shifting and event support across Amravati and
-        nearby areas.
+        {data.footer.description}
       </p>
     </div>
   );

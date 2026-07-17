@@ -1,5 +1,5 @@
+import ProcessStep from "@/components/process/ProcessStep";
 import { processSteps } from "@/data";
-import ProcessStep from "./ProcessStep";
 
 export default function ProcessTimeline() {
   return (
@@ -9,7 +9,7 @@ export default function ProcessTimeline() {
         className="absolute left-1/2 top-0 h-full w-px -translate-x-1/2 bg-primary/15"
       />
 
-      <div className="space-y-20">
+      <div className="space-y-6 lg:space-y-20">
         {processSteps.map(({ id, icon, title, description }, index) => (
           <ProcessStep
             key={id}

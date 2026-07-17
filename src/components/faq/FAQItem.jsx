@@ -1,5 +1,5 @@
-import { FiChevronDown } from "react-icons/fi";
 import clsx from "clsx";
+import { FiChevronDown } from "react-icons/fi";
 
 export default function FAQItem({ question, answer , isOpen , onToggle }) {
 

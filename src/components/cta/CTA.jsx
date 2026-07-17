@@ -14,7 +14,7 @@ export default function CTA() {
   );
 
   return (
-    <section ref={ctaRef} className="relative isolate overflow-hidden py-32">
+    <section id="contact" ref={ctaRef} className="relative isolate overflow-hidden py-32">
       <div className="absolute left-1/2 top-1/2 w-152 h-152 -translate-x-1/2 -translate-y-1/2 rounded-full bg-primary/10 blur-[180px]" />
 
       <div className="relative z-10 mx-auto max-w-7xl px-5">
