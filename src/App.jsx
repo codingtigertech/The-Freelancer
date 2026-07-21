@@ -6,6 +6,7 @@ import Services from "@/components/services/Services";
 import Footer from "@/components/footer/Footer";
 import WhyChoose from "@/components/whyChoose/WhyChoose";
 import FAQ from "@/components/faq/FAQ";
+import { Analytics } from "@vercel/analytics/next";
 
 const App = () => {
   return (
@@ -14,14 +15,15 @@ const App = () => {
 
       <main className="pt-28">
         <Hero />
-        <Services/>
-        <Process/>
-        <WhyChoose/>
-        <CTA/>
-        <FAQ/>
+        <Services />
+        <Process />
+        <WhyChoose />
+        <CTA />
+        <FAQ />
       </main>
 
-      <Footer/>
+      <Footer />
+      <Analytics />
     </div>
   );
 };
