@@ -6,7 +6,7 @@ import Services from "@/components/services/Services";
 import Footer from "@/components/footer/Footer";
 import WhyChoose from "@/components/whyChoose/WhyChoose";
 import FAQ from "@/components/faq/FAQ";
-import { Analytics } from "@vercel/analytics/next";
+import { Analytics } from "@vercel/analytics/react";
 
 const App = () => {
   return (
